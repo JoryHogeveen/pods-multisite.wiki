@@ -1,7 +1,7 @@
 Before using the sync options, please keep the following notes in mind:
 
 - Sync is not bi-directional by default. If you want to sync both ways you need to check the current site as well
-- This plugin should be enabled on every site that you want to sync FROM. The sites you sync TO don't require this plugin to be active (unless you also want to sync FROM this site as well..) See **Sync Logic** for some config examples.
+- This plugin should be enabled on every site that you want to sync FROM. The sites you sync TO don't require this plugin to be active (unless you also want to sync FROM those sites as well..) See **Sync Logic** for some config examples.
 - If you use bi-directional relationship field, please make sure the relationship fields are available in the remote site.
 
 ## Sync logic
