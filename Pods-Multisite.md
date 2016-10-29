@@ -27,4 +27,4 @@ Bi-directional synchronisation.
 ### Config 3: "Partial sync" > Sync from/to a selection of sites
 
 Bi-directional synchronisation between some sites in your network.
-Basically works exactly the same als "Full sync" but you only select the sites you want to sync ;).
+Basically works exactly the same als "Full sync" but you only select the sites you want to sync and leave the others unchecked ;).
