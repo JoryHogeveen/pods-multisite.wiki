@@ -24,7 +24,7 @@ Bi-directional synchronisation.
 3. Enable synchronisation on your Pods for all sites. This needs to be set for every Pod. _This configuration will only need to be done on 1 of your sites. Pods Multisite will also sync the sync-configuration (sync-ception yay!)_
 4. Every time you save a Pod **on any site** the options and configuration will be synced to the sites you have enabled for synchronisation.
 
-### Config 2: "Partial sync" > Sync from/to a selection of sites
+### Config 3: "Partial sync" > Sync from/to a selection of sites
 
 Bi-directional synchronisation between some sites in your network.
 Basically works exactly the same als "Full sync" but you only select the sites you want to sync ;).
