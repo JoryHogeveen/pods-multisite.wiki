@@ -6,7 +6,7 @@ Before using the sync options, please keep the following notes in mind:
 
 ## Sync logic
 
-### Case 1: "Master site" > Sync only from 1 site to the others.
+### Config 1: "Master site" > Sync only from 1 site to the others.
 
 - 3 sites (`site_1`, `site_2` and `site_3`)
 - 2 Pods (`pods_1` and `pods_2`)
@@ -16,7 +16,7 @@ Before using the sync options, please keep the following notes in mind:
 3. Enable synchronisation on your Pods. This needs to be set for every Pod.
 4. Every time you save a Pod **on your master site** the options and configuration will be synced to the sites you have enabled for synchronisation.
 
-### Case 2: "Full sync" > Sync from all sites to all sites
+### Config 2: "Full sync" > Sync from all sites to all sites
 
 - 3 sites (`site_1`, `site_2` and `site_3`)
 - 2 Pods (`pods_1` and `pods_2`)
